@@ -78,7 +78,7 @@ $d_{bRT_e}$ | Binding rate of RNAase to the ribosome bound excisionase mRNA| 20 
 $d_{uRT_e}$ | Unbinding rate of RNAase | 2 | $hour^{-1}$
 $d_{RT_e}$ | RNAase mediated degradation rate of ribosome bound excisionase mRNA| 0.005 | $hour^{-1}$
 
-# Fluorescent protein calibration parameters:
+# Fluorescent protein calibration parameters
 
 | Measurement | Slope  | Offset   |
 |-------------|--------|----------|
