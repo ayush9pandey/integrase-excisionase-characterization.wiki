@@ -12,7 +12,7 @@ Here you will find the supporting information for the paper:
 | $R_{\text{tot}}$  | Total ribosomes in cell-free mixture | 400    | nM     |
 | $E_{\text{tot}}$  | Total endonucleases in cell-free mixture | 30     | nM     |
 
-# Parameters for Bxb1 integrase expression in cell-free
+# Parameters for Bxb1 integrase expression and action in cell-free
 
 | Parameter      | Description                                                   | Value  | Unit                 |
 |----------------|---------------------------------------------------------------|--------|----------------------|
@@ -44,9 +44,42 @@ Here you will find the supporting information for the paper:
 | $d_{bT}$     | Binding rate of RNAase to the reporter mRNA                  | 10     | $nM^{-1}hour^{-1}$  |
 | $d_{uT}$     | Unbinding rate of RNAase from the reporter mRNA              | 2      | $hour^{-1}$           |
 | $d_{T}$      | RNAase mediated degradation rate of reporter mRNA            | 0.001  | $hour^{-1}$           |
-| $d_{bRT}$    | Binding rate of RNAase to ribosome bound reporter mRNA | 10 | $nM^{-1}$hour$^{-1}$           |
+| $d_{bRT}$    | Binding rate of RNAase to ribosome bound reporter mRNA | 10 | $nM^{-1}hour^{-1}$           |
 | $d_{uRT}$    | Unbinding rate of RNAase from ribosome bound reporter mRNA    | 2      | $hour^{-1}$           |
 | $d_{RT}$    | Unbinding rate of RNAase from ribosome bound reporter mRNA    | 0.005      | $hour^{-1}$           |
+
+# Parameters for Bxb1 excisionase expression and action in cell-free
+
+Parameter | Description | Value | Unit
+-- | -- | -- | --
+$a_{e_1}$ | Binding rate of excisionase to integrase bound attL-attR site on the DNA | 2 | $nM^{-n_e}hour^{-1}$
+$d_{e_1}$ | Unbinding rate of excisionase from integrase bound attL-attR site on the DNA | 0.01 | $hour^{-1}$
+$a_{s_1}$ | Binding rate of integrase to excisionase | 0.02 | $nM^{-1}hour^{-1}$
+$d_{s_1}$ | Unbinding rate of integrase from excisionase | 1 | $hour^{-1}$
+$a_{e_2}$ | Binding rate of integrase-excisionase complex to attL-attR site on the DNA | 1 | $nM^{-n_e}hour^{-1}$
+$d_{e_2}$ | Unbinding rate of integrase-excisionase complex from attL-attR site on the DNA | 0.02 | $hour^{-1}$
+$a_{s_2}$ | Binding rate of excisionase to integrase bound attP-attB site on the DNA | 0.02 | $nM^{-n_e}hour^{-1}$
+$d_{s_2}$ | Unbinding rate of excisionase from integrase bound attP-attB site on the DNA | 0.05 | $hour^{-1}$
+$a_{r_1}$ | Unbinding rate of integrase, excisionase, and attP-attB site on the DNA from their complex | 0.02 | $hour^{-1}$
+$d_{r_1}$ | Binding rate of integrase, excisionase, and attP-attB site on the DNA to form a complex | 0.01 | $nM^{-(n_e + n_i)}hour^{-1}$
+$a_{r_2}$ | Binding rate of integrase-excisionase complex to attP-attB site on the DNA | 0.02 | $nM^{-n_e}hour^{-1}$
+$d_{r_2}$ | Unbinding rate of integrase-excisionase complex and attP-attB site on the DNA from their complex | 0.01 | $hour^{-1}$
+$k_{bp_e}$ | Binding rate of RNAP to transcribe excisionase mRNA | 100 | $nM^{-1}hour^{-1}$
+$k_{up_e}$ | Unbinding rate of RNAP from the excisionase DNA | 1 | $hour^{-1}$
+$k_{tx_e}$ | Transcription rate of excisionase expressing mRNA | 0.292 | $hour^{-1}$
+$k_{br_e}$ | Binding rate of ribosome to the excisionase mRNA | 100 | $nM^{-1}hour^{-1}$
+$a_{e_1}$ | Binding rate of excisionase to integrase bound attL-attR site on the DNA | 2 | $nM^{-n_e}hour^{-1}$
+$d_{e_1}$ | Unbinding rate of excisionase from integrase bound attL-attR site on the DNA | 0.01 | $hour^{-1}$
+$a_{s_1}$ | Binding rate of integrase to excisionase | 0.02 | $nM^{-1}hour^{-1}$
+$d_{s_1}$ | Unbinding rate of integrase from excisionase | 1 | $hour^{-1}$
+$a_{e_2}$ | Binding rate of integrase-excisionase complex to attL-attR site on the DNA| 1 | $nM^{-n_e}hour^{-1}$
+$d_{e_2}$ | Unbinding rate of integrase-excisionase complex from attL-attR site on the DNA| 0.02 | $hour^{-1}$
+$a_{s_2}$ | Binding rate of excisionase to integrase bound attP-attB site on the DNA | 0.02 | $nM^{-n_e}hour^{-1}$
+$d_{s_2}$ | Unbinding rate of excisionase from integrase bound attP-attB site on the DNA | 0.05 | $hour^{-1}$
+$a_{r_1}$ | Unbinding rate of integrase, excisionase, and attP-attB site on the DNA from their complex | 0.02 | $hour^{-1}$
+$d_{r_1}$ | Binding rate of integrase, excisionase, and attP-attB site on the DNA to form a complex| 0.01 | $nM^{-(n_e + n_i)}hour^{-1}$
+$a_{r_2}$ | Binding rate of integrase-excisionase complex to attP-attB site on the DNA| 0.02 | $nM^{-n_e}hour^{-1}$
+$d_{r_2}$ | Unbinding rate of integrase-excisionase complex and attP-attB site on the DNA | 0.01 | $hour^{-1}$
 
 # Fluorescent protein calibration parameters:
 
